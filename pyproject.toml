@@ -1,0 +1,7 @@
+[project]
+name = "turbofan-predictive-maintenance"
+version = "0.1.0"
+description = "End-to-end predictive maintenance system for turbofan engines using NASA C-MAPSS data"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
